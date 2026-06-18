@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi there! 👋 I'm Anas
 
-<!--
-**anasofficial601-arch/anasofficial601-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a solo developer from India, currently pursuing my B.Tech in Electronics and Communication Engineering. I enjoy building software that solves real problems and tinkering with hardware.
 
-Here are some ideas to get you started:
+### 🚀 What I'm Working On
+*   **Tradelock OS:** Building a specialized SaaS trading journal designed to enforce psychological discipline (featuring protocol locks and a P&L kill switch).
+*   **Hardware Projects:** Experimenting with microcontrollers, 8051 architecture, and Arduino-based simulations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Tools
+*   **Languages:** JavaScript, Python, C++
+*   **Databases:** MongoDB
+*   **Hardware:** Tinkercad, I2C integrations
+
+### 📫 Let's Connect
+*   [LinkedIn](https://www.linkedin.com/in/anasthetic) | [Twitter](https://x.com/UIByAnas)
