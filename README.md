@@ -7,14 +7,26 @@ I'm a solo developer from India, currently pursuing my B.Tech in Electronics and
 
 ### 🛠️ Tech Stack & Tools
 
-*   **Languages:** JavaScript, Python, C++
-*   **Frontend & Frameworks:** React, Node.js, Express, Vite
-*   **Styling & Animation:** Tailwind CSS, Framer Motion, Lucide React
-*   **Libraries:** Recharts (Data Visualization), Axios, PapaParse (CSV Parsing)
-*   **Databases:** MongoDB
-*   **Cloud, Hosting & Auth:** Render, Firebase, Firebase Auth, Cloudinary
-*   **APIs & Services:** Resend (Email), JSON-LD (SEO), Google Search Console
-*   **Hardware:** Tinkercad, I2C integrations, 8051 Architecture
+**Frontend & Frameworks**<br>
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
+![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
+
+**Styling & Animation**<br>
+![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Framer](https://img.shields.io/badge/Framer-Black?style=for-the-badge&logo=framer&logoColor=blue)
+
+**Database & Cloud**<br>
+![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
+![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
+
+**Languages & Hardware**<br>
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
 
 ### 📫 Let's Connect
 *   [LinkedIn](https://www.linkedin.com/in/anasthetic) | [Twitter](https://x.com/UIByAnas)
